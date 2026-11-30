@@ -8,6 +8,7 @@
 - 2026-11-09: /everyday-tasks-free-ai-assistant/ QUEUED (tags: Artificial Intelligence, ChatGPT, Productivity, AI Tools, Life Hacks) – pack: weekly/2026-11-09-pack.md
 - 2026-11-16: /eu-flight-delay-compensation-americans/ QUEUED (tags: Travel, Travel Tips, Air Travel, Consumer Rights, Europe Travel) – pack: weekly/2026-11-16-pack.md
 - 2026-11-23: /cheapest-time-to-fly-to-europe/ QUEUED (tags: Travel, Travel Tips, Cheap Flights, Europe Travel, Budget Travel) – pack: weekly/2026-11-23-pack.md
+- 2026-11-30: /best-password-manager-for-travelers/ QUEUED (tags: Password Manager, Cybersecurity, Online Privacy, Travel Tips, Technology) – pack: weekly/2026-11-30-pack.md
 - cheap flights story: https://medium.com/@hello_27834/how-to-find-cheap-flights-from-anywhere-7-habits-that-actually-work-curio-cove-d7a139737c49 (title fixed 2026-10-20)
 
 ## Quora – answered
